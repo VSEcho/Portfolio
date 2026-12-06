@@ -12,7 +12,7 @@
 | **Team** | 16 people: 6 designers (one of them acting as producer), 5 artists, 5 programmers |
 | **Duration** | 10 March - 24 April 2026 (about six and a half weeks) |
 | **Tools** | Unity 6.2 (6000.2.12f1, URP), GitHub with Fork, Notion |
-| **Links** | Source, build and documentation are not public. Only screenshots and GIFs from the playthrough video can be shared (see Materials) |
+| **Links** | Source, build and documentation are not public. Only screenshots and GIFs can be shared (see Materials) |
 
 ## Context and goal
 
