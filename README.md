@@ -4,7 +4,7 @@
 
 **Games Production** · Milan, Italy (open to relocation)
 
-I'm a game design student at Digital Bros Game Academy, aiming for a career in games production with a focus on team coordination. I have worked as a game designer in a 16-person academic team, as a producer in a 14-person team, and I have coordinated people outside of games: a 20+ person team as editor-in-chief of the gaming section of the blog SpaceNerd.it, and fighting game tournaments of up to 100 players.
+I'm a game design student at Digital Bros Game Academy, aiming for a career in the game industry in the production department, with a focus on team coordination and planning. I have worked and coordinated a diverse set of projects and activities. During my academy studies I worked as a game designer in a 16-person team and as a producer in a 14-person team. I have also managed a team of 20+ people as editor-in-chief of the gaming section of the blog SpaceNerd.it, and organized fighting game tournaments of up to 100 players.
 
 This repository collects my case studies and supporting material. Each case study states what I did personally, separate from the team's work.
 
@@ -12,26 +12,26 @@ This repository collects my case studies and supporting material. Each case stud
 
 | Project | Role | Type | Case study |
 |---|---|---|---|
-| **Antique: The Last Owner** | Producer | Academic, team of 14, 3 months | [Read](progetti/antique.md) |
-| **FLANK** | Game designer (Stealth F minigame, Social section) | Academic, team of 16, mobile casual game | [Read](progetti/flank.md) |
+| **Antique: The Last Owner** | Producer | Academic, team of 14, 3 months | [Details](progetti/antique.md) |
+| **FLANK** | Game designer (Stealth F minigame, Social interactions, Metrics tracking and LiveOps planning) | Academic, team of 16, mobile casual game | [Details](progetti/flank.md) |
 
 More projects (academic, independent, prototypes) will be added over time.
 
 ## Skills and tools
 
-- **Production:** Agile (Kanban, Scrum), project management, team coordination
-- **Design:** level design, GDD writing, Unity prototyping and tuning
-- **Tools:** Unity, Git/Fork, Notion, ClickUp, Trello, Figma, Google Workspace
+- **Production:** Agile (Kanban, Scrum), project management, team coordination, bug and feedback tracking
+- **Design:** level design, documentation writing, Unity prototyping and tuning
+- **Tools:** Unity, versioning softwares (Git/Fork), Notion, ClickUp, Trello, Figma, Google Workspace, Microsoft Office Suite
 
 ## Extra
 
-Activities outside game development that show how I work with teams and communities:
+Activities related to gaming that show how I manage and coordinate work with teams and communities:
 
-- [SpaceNerd.it](extra/spacenerd.md): editor-in-chief of the gaming section of a blog, working with a team of 20+ people (2019 to today)
-- [Super Smash Bros. Ultimate tournaments](extra/tournaments.md): organizer of tournaments of up to 100 players (2020 to 2025)
+- [SpaceNerd.it](extra/spacenerd.md): writer (2019 - today) and editor-in-chief (2024 - today) of the gaming section of a nerd culture blog, working with a team of 20+ people
+- [Super Smash Bros. Ultimate tournaments](extra/tournaments.md): organizer of tournaments of up to 100 players (2020 - 2025)
 
 ## Contact
 
 - LinkedIn: [daniele-tarantino21](https://www.linkedin.com/in/daniele-tarantino21/)
 - Email: daniel.tarantino21@gmail.com
-- itch.io: [vsdice.itch.io](https://vsdice.itch.io/)
+- Itch.io: [vsdice.itch.io](https://vsdice.itch.io/)
