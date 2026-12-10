@@ -52,14 +52,6 @@ I only worked as a game designer. I did not hold a production or coordination ro
 - Co-wrote part of the pitch content with teammates and structured the slide order.
 - Implemented the Quest screen, the trophy room and the trophy inspection screen UI in Unity in the last two days before delivery.
 
-**Work of the team, not mine**
-
-- Producer and department leads planned tasks and priorities.
-- Other parts of documentation were written by other designers.
-- Programmers implemented the mechanics and systems, including the player detection system and the fixes to Flank's responsiveness.
-- Artists created the assets; a teammate implemented the rest of the UI.
-- The lead designer built the two other standard Stealth F levels.
-
 ## Process and methodology
 
 The team used a hybrid workflow of Kanban and Scrum. Each milestone (Pitch, Alpha, Beta, Release) worked as a sprint, with tasks to be completed by its end. The producer and the department leads planned the tasks.
