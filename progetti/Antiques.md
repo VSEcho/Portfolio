@@ -36,7 +36,7 @@ Task assignment belonged to the department leads, not to me.
  
 ## Process and methodology
  
-We worked in sprints, using a mix of Kanban and Scrum, the same approach as on FLANK. Fixed standups took place every three days and lasted about 40 minutes. I coordinated all meetings, not only the standups.
+We worked in sprints, using a mix of Kanban and Scrum, the same approach as on FLANK. Fixed standups took place every three days and lasted about 40 minutes. I coordinated all meetings, not only the standups. I structured tasks and sprints sequentially, so that work was always open when a task finished, while leaving some time for flexibility.
  
 **Tools and how I used them:**
  
@@ -82,21 +82,20 @@ The professors' feedback was generally positive, though they pointed out that pr
  
 ## What I learned
  
-- **Raising problems with colleagues:** Early in the project I had a disagreement with a designer about how documentation was written, and I raised it without enough tact. Next time I would handle it with more care.
-- **Being more demanding on task tracking:** The programmers rarely updated their tasks in ClickUp. I should have asked for it more firmly, because the roadmap is only as good as the data behind it.
-- **More meetings:** I would have called more meetings, even when not everyone could attend, to keep the whole group updated more often.
+**What I would repeat.** I would keep the fixed meetings and the way we arrived at fixed working hours with the programmers, which allowed at least a couple of them to work together while the others worked asynchronously.
+ 
+**What I would do differently.** I would change three things. Early in the project I had a disagreement with a designer about how documentation was written, and I raised it without enough tact: the mistake was mine, and I would handle it with more care. I would also be more demanding with the programmers, who rarely updated their tasks in ClickUp. Finally, I would call more meetings, even when not everyone could attend, to keep the whole group updated more often.
+ 
+**A skill I developed.** Time management, closely tied to the programming department challenge: planning around the limited and uneven hours people actually had.
+ 
+**What it taught me about production.** A large part of the producer role is how you communicate things to your teammates. I learned to act as a bridge between the misunderstandings of the different departments, while respecting the sensibilities of everyone in the group.
  
 ## Materials and links
  
-**Screenshots**
+- Gameplay screenshots and GIFs (to be added)
  
-![Roadmap (Gantt view in ClickUp)](../assets/antiques/roadmap.png)
- 
-![Macro-level task list in ClickUp](../assets/antiques/general-tasks.png)
- 
-![Feedback and bug tracking sheet in Google Sheets](../assets/antiques/feedback-sheet.png)
- 
-**Documentation**
+- Process screenshots: roadmap (Gantt view in ClickUp), macro-level task list in ClickUp, feedback and bug tracking sheet in Google Sheets (to be added)
  
 - Source, build and GDD: not public
+ 
 - Part of the project documentation (the art and programming folders on the team Drive) is no longer available.
