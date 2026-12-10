@@ -102,7 +102,7 @@ I took part in both playtests organized by the academy (30 March and 14 April, e
 - **Decision:** the lead decided I would help in implementing the assets for the quest screen, trophy room and trophy inspection in Unity while a teammate built the rest of the UI. I also worked on Metrics and Live Ops to ensure they were finished for delivery.
 - **Outcome:** UI work was completed two days before delivery. The cost was that Metrics and Live Ops were left for the last stretch. They were written in an hour on the day of delivery.
 
-## Results
+## Outcome
 
 - All deliverables required by the brief were handed in. All milestones - Pitch, Alpha, Beta, Release - were met on time.
 - The build respected the size limits. The APK was 64 MB of the 100 MB limit. It was tested on the reference phone thanks to the Academy.
